@@ -1,0 +1,6 @@
+{
+  "name": "مِداد — منظم المذاكرة الذكي",
+  "description": "منظم مذاكرة ذكي ورفيق شخصي بالذكاء الاصطناعي باللغة العربية مع دعم كامل لـ RTL ووضع الإنقاذ السريع والمراجعة المتباعدة وتصحيح الصور والتسميع الصوتي.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
